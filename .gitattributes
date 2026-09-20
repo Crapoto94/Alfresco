@@ -1,0 +1,22 @@
+# Normalise les fins de ligne : LF partout (déploiement Linux).
+* text=auto eol=lf
+
+*.sh      text eol=lf
+*.bash    text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf
+*.md      text eol=lf
+*.txt     text eol=lf
+Makefile  text eol=lf
+.env.example text eol=lf
+
+# Fichiers Windows (si ajoutés un jour)
+*.bat     text eol=crlf
+*.cmd     text eol=crlf
+
+# Binaires
+*.png binary
+*.jpg binary
+*.gz  binary
+*.tar binary
+*.tgz binary

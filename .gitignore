@@ -1,0 +1,33 @@
+# Secrets and local state - never commit
+.env
+.env.*
+!.env.example
+
+# Generated keystore and certificates
+config/alfresco/keystore/*
+!config/alfresco/keystore/.gitkeep
+config/traefik/certs/*
+!config/traefik/certs/.gitkeep
+config/traefik/dynamic/tls.yml
+
+# Backups
+backups/
+
+# Local logs
+logs/
+
+# Vendor binaries
+vendor/*.tgz
+vendor/*.tar.gz
+vendor/*.zip
+vendor/get-docker.sh
+vendor/docker-compose-linux-*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local deployment credentials / archives
+SSH.txt
+*.tar.gz

@@ -1,0 +1,14 @@
+# Pinned container images used by the stack.
+# ${VAR} are resolved from .env by scripts/03-pull-images.sh.
+docker.io/alfresco/alfresco-content-repository-community:${ALFRESCO_TAG}
+docker.io/alfresco/alfresco-share:${SHARE_TAG}
+docker.io/alfresco/alfresco-transform-core-aio:${TRANSFORM_TAG}
+docker.io/alfresco/alfresco-activemq:${ACTIVEMQ_TAG}
+docker.io/alfresco/alfresco-content-app:${ACA_TAG}
+docker.io/alfresco/alfresco-elasticsearch-batch-indexing:${BATCH_INDEXER_TAG}
+quay.io/alfresco/alfresco-control-center:${ACC_TAG}
+docker.io/postgres:${POSTGRES_TAG}
+docker.io/elasticsearch:${ELASTICSEARCH_TAG}
+docker.io/kibana:${KIBANA_TAG}
+docker.io/traefik:${TRAEFIK_TAG}
+docker.io/eclipse-temurin:17-jre
