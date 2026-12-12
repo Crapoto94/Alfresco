@@ -297,6 +297,10 @@ services:
         condition: service_healthy
     environment:
       TZ: ${TZ:-Europe/Paris}
+      # Par défaut le transformateur se déclare « à redémarrer » après 10 240 conversions (prévu pour
+      # Kubernetes) : sous Docker il restait alors indéfiniment « unhealthy ». Limite relevée ; la
+      # limite mémoire (mem_limit) et restart: unless-stopped couvrent une éventuelle fuite.
+      maxTransforms: ${TRANSFORM_MAX_TRANSFORMS:-10000000}
       JAVA_OPTS: >-
         -XX:MinRAMPercentage=50
         -XX:MaxRAMPercentage=80
